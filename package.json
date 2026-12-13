@@ -1,0 +1,49 @@
+{
+  "name": "canvas-css-roundrect",
+  "version": "1.0.0",
+  "description": "Draw rounded rectangle on canvas using CSS border-radius syntax",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "types"
+  ],
+  "scripts": {
+    "test:unit": "vitest run --project unit",
+    "test:browser": "vitest run --project browser",
+    "test": "vitest run",
+    "build:types": "tsc",
+    "prepublishOnly": "pnpm test && pnpm run build:types"
+  },
+  "keywords": [
+    "canvas",
+    "canvas2d",
+    "roundRect",
+    "border-radius",
+    "css",
+    "rounded-rectangle"
+  ],
+  "author": "Amin Missaoui",
+  "license": "MIT",
+  "devDependencies": {
+    "@vitest/browser-playwright": "^5.1.2",
+    "playwright": "^1.66.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.29.0"
+}
