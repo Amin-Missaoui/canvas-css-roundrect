@@ -30,6 +30,12 @@
     "css",
     "rounded-rectangle"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Amin-Missaoui/canvas-css-roundrect.git"
+  },
+  "bugs": "https://github.com/Amin-Missaoui/canvas-css-roundrect/issues",
+  "homepage": "https://github.com/Amin-Missaoui/canvas-css-roundrect#readme",
   "author": "Amin Missaoui",
   "license": "MIT",
   "devDependencies": {
